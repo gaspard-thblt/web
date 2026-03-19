@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Logo GT">
+  <rect width="512" height="512" fill="#F2F5FF"/>
+  <circle cx="256" cy="256" r="190" fill="none" stroke="#104E8B" stroke-width="8"/>
+  <text x="256" y="278" text-anchor="middle" fill="#104E8B" font-family="'simplon_ecal_monoregular', monospace" font-size="96" letter-spacing="8">GT</text>
+</svg>
